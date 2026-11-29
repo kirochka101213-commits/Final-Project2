@@ -86,7 +86,7 @@ body {
     margin: 0;
 }
 
-.sec3-but1 {
+.button1 {
     color: #D41443;
     font-size: 19px;
     font-family: "DM Sans", sans-serif;
@@ -223,23 +223,150 @@ body {
 }
 
 .dot {
-    height: 12px;
-    width: 12px;
+    height: 13px;
+    width: 13px;
     background-color: #D9D9D9;
     border-radius: 12px;
 }
 
 .house {
     color: #D31342;
-    font-size: 15px;
-    margin-bottom: 4px;
+    font-size: 14px;
     margin-left: 0;
 }
 
 .dots {
     display: flex;
     flex-direction: row;
+    align-items: center;
     justify-content: center;
-    gap: 15px;
+    gap: 18px;
 }
+
+.schedule-title1 {
+    text-transform: uppercase;
+    color: #FFFFFF;
+    height: 32px;
+    width: 75px;
+    border-radius: 7px;
+    background-color: #F0D1A5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    margin-bottom: 10px;
+    margin-top: 40px;
+}
+
+.schedule-mini-title {
+    color: #000000;
+    font-family: "DM Sans", sans-serif;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.schedule-text1 {
+    color: #907E82;
+    font-family: "DM Sans", sans-serif;
+    letter-spacing: 0.5px;
+    font-size: 18px;
+    width: 270px;
+    font-weight: 500;
+    line-height: 35px;
+}
+
+.schedule-line {
+    width: 260px;
+    margin-left: 0;
+    margin-right: 0;
+    border: none;
+    height: 1.5px;
+    background-color: #E1E1E1;
+}
+
+.schedule-line1 {
+    width: 260px;
+    margin-left: 0;
+    margin-right: 0;
+    border: none;
+    height: 1.5px;
+    background-color: #E1E1E1;
+    margin-bottom: 25px;
+}
+
+.schedule-time {
+    color: #FFA5BA;
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.schedule-number {
+    color: #907E82;
+    font-family: "DM Sans", sans-serif;
+    line-height: 35px;
+    font-size: 18px;
+    width: 200px;
+    font-weight: 500;
+    margin-top: 27px;
+    margin-bottom: 35px;
+}
+
+.schedule-mini-title1 {
+    color: #000000;
+    font-family: "DM Sans", sans-serif;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+    font-size: 18px;
+    margin: 0;
+}
+
+.schedule-times {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 27px;
+}
+
+.schedule {
+    height: 650px;
+    width: 300px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0 40px;
+    box-shadow: 0px 8px 30px #2a191d1a;
+    
+}
+
+.schedule2-title1 {
+    text-transform: uppercase;
+    color: #FFFFFF;
+    height: 32px;
+    width: 140px;
+    border-radius: 7px;
+    background-color: #C2E297;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    margin-bottom: 10px;
+    margin-top: 40px;
+}
+
+.schedules {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 130px;
+}
+
     
