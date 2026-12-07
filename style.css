@@ -1,5 +1,5 @@
 @media (min-width: 769px) {
-
+}
 .sec3-mini-title {
     color: #FFA5BA;
     font-family: "Titan One", sans-serif;
@@ -563,6 +563,7 @@ footer {
     letter-spacing: 1px;
     display: flex;
     justify-content: center;
+    margin-top: 25px;
 }
 
 .footer-titles {
@@ -577,7 +578,11 @@ footer {
     justify-content: space-between;
     padding: 0px 90px;
 }
+
+footer {
+    padding-bottom: 10px;
 }
+
 @media (max-width: 768px) {
 
 .sec3-mini-title {
@@ -738,7 +743,7 @@ body {
   }
 }
 
-.mini-img:hover {
+.mini-img:active {
   animation: heartbeat 1.2s ease-in-out infinite;
 }
 
@@ -784,6 +789,7 @@ body {
 .arts {
     margin-top: 0;
     width: 768px;
+    height: 320px;
 }
 
 .avatar {
@@ -792,7 +798,7 @@ body {
     margin-bottom: 20px;
 }
 
-.avatar:hover {
+.avatar:active {
   animation: heartbeat 1.2s ease-in-out infinite;
 }
 
@@ -979,12 +985,12 @@ body {
     
 }
 
-.schedule:hover {
+.schedule:active {
     transform: translateY(-8px);
     box-shadow: 5px 20px 40px #9e002550;
 }
 
-.mini-img:hover {
+.mini-img:active {
   animation: heartbeat 1.2s ease-in-out infinite;
 }
 
@@ -1041,15 +1047,15 @@ body {
 }
 
 
-.button2:hover .arrow {
+.button2:active .arrow {
   transform: translateX(4px);
 }
 
-.button1:hover {
+.button1:active {
   background-color: #ECEBEB;
 }
 
-.button1:hover .arrow {
+.button1:active .arrow {
   background-color: #ECEBEB;
   transform: translateX(4px);
 }
@@ -1119,7 +1125,7 @@ footer {
     transition: background-color 0.5s ease, transform 0.3s ease;
 }
 
-.ikons:hover .ikon-div {
+.ikons:active .ikon-div {
   background-color: #D41443;
 }
 
@@ -1339,7 +1345,7 @@ body {
   }
 }
 
-.mini-img:hover {
+.mini-img:active {
   animation: heartbeat 1.2s ease-in-out infinite;
 }
 
@@ -1383,6 +1389,7 @@ body {
 
 .arts {
     width: 320px;
+    height: 120px;
 }
 
 .avatar {
@@ -1391,7 +1398,7 @@ body {
     margin-bottom: 20px;
 }
 
-.avatar:hover {
+.avatar:active {
   animation: heartbeat 1.2s ease-in-out infinite;
 }
 
@@ -1579,12 +1586,12 @@ body {
     
 }
 
-.schedule:hover {
+.schedule:active {
     transform: translateY(-8px);
     box-shadow: 5px 20px 40px #9e002550;
 }
 
-.mini-img:hover {
+.mini-img:active {
   animation: heartbeat 1.2s ease-in-out infinite;
 }
 
@@ -1641,15 +1648,15 @@ body {
 }
 
 
-.button2:hover .arrow {
+.button2:active .arrow {
   transform: translateX(4px);
 }
 
-.button1:hover {
+.button1:active {
   background-color: #ECEBEB;
 }
 
-.button1:hover .arrow {
+.button1:active .arrow {
   background-color: #ECEBEB;
   transform: translateX(4px);
 }
@@ -1739,7 +1746,7 @@ footer {
     transition: background-color 0.5s ease, transform 0.3s ease;
 }
 
-.ikons:hover .ikon-div {
+.ikons:active .ikon-div {
   background-color: #D41443;
 }
 
