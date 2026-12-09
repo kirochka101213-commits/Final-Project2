@@ -59,24 +59,15 @@ body {
     margin-top: 50px;
     margin-left: 140px;
     height: 560px;
-    animation: rotate 8s ease-in-out infinite;
+    perspective: 900px;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
 }
 
-@keyframes rotate {
-  0% {
-    transform: rotate(0deg);
-  }
-  35% {
-    transform: rotate(3deg);
-  }
-  65% {
-    transform: rotate(-3deg);
-  }
-
-  100% {
-    transform: rotate(0deg)
-  }
+.cow-img:hover {
+    transform: rotateY(180deg);
 }
+
 
 .sec3-text {
     font-family: "DM Sans", sans-serif;
@@ -645,23 +636,13 @@ body {
     margin-top: 50px;
     margin-left: 32px;
     height: 350px;
-    animation: rotate 8s ease-in-out infinite;
+    perspective: 900px;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
 }
 
-@keyframes rotate {
-  0% {
-    transform: rotate(0deg);
-  }
-  35% {
-    transform: rotate(3deg);
-  }
-  65% {
-    transform: rotate(-3deg);
-  }
-
-  100% {
-    transform: rotate(0deg)
-  }
+.cow-img:active {
+    transform: rotateY(180deg);
 }
 
 .sec3-text {
@@ -788,7 +769,7 @@ body {
 .arts {
     margin-top: 0;
     width: 768px;
-    height: 320px;
+    height: 290px;
 }
 
 .avatar {
@@ -1251,23 +1232,13 @@ body {
     margin-top: 50px;
     margin-right: 20px;
     height: 300px;
-    animation: rotate 8s ease-in-out infinite;
+        perspective: 900px;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
 }
 
-@keyframes rotate {
-  0% {
-    transform: rotate(0deg);
-  }
-  35% {
-    transform: rotate(3deg);
-  }
-  65% {
-    transform: rotate(-3deg);
-  }
-
-  100% {
-    transform: rotate(0deg)
-  }
+.cow-img:active {
+    transform: rotateY(180deg);
 }
 
 .sec3-text {
